@@ -1,0 +1,4 @@
+/__pyccache__/
+/.venv/
+/.idea/
+*.pyc
